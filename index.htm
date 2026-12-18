@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jo Beauty | Nail Designer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:#fcf7f3;color:#302723}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;background:#fff8f4;position:sticky;top:0;z-index:10}
+.logo{font:700 28px 'Playfair Display';color:#b77e76}
+nav a{margin-left:20px;text-decoration:none;color:#493b36;font-size:14px}
+.hero{padding:75px 7%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px}
+.tag{color:#b77e76;letter-spacing:3px;font-size:12px;text-transform:uppercase}
+h1,h2,h3{font-family:'Playfair Display',serif}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.1;margin:20px 0}
+h1 span{color:#b77e76}
+p{line-height:1.8;color:#796b65;margin:15px 0}
+.btn{display:inline-block;background:#302723;color:white;padding:14px 24px;border-radius:30px;text-decoration:none;border:0;cursor:pointer;transition:.3s}
+.btn:hover{transform:translateY(-4px);background:#b77e76}
+.hero img{width:100%;height:440px;object-fit:cover;border-radius:180px 180px 20px 20px}
+section{padding:75px 7%}
+.heading{text-align:center;margin-bottom:40px}
+.heading h2{font-size:42px;margin:15px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;padding:30px;border-radius:20px;border:1px solid #eee0d8;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 15px 30px #0001}
+.card h3{font-size:25px;margin:15px 0}
+.price{font-size:24px;font-weight:bold;margin:20px 0}
+.card button{width:100%;padding:13px;border-radius:30px;border:0;background:#f1dfd9;cursor:pointer}
+.gallery{background:#f1e5df}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.photos img{width:100%;height:280px;object-fit:cover;border-radius:18px;transition:.3s}
+.photos img:hover{transform:scale(1.03)}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.review{padding:25px;background:white;border-radius:18px}
+.stars{color:#d6a13c}
+.booking{background:#f1e5df}
+.formbox{max-width:650px;margin:auto;background:white;padding:35px;border-radius:24px}
+.formbox h2{font-size:35px;margin:15px 0}
+form{display:grid;gap:16px}
+label{font-size:14px;font-weight:600}
+input,select{width:100%;padding:14px;border:1px solid #e5d6ce;border-radius:12px;background:#fcf7f3;margin-top:7px;font:inherit}
+.submit{padding:16px;background:#218653;color:white;border:0;border-radius:30px;font-weight:bold;cursor:pointer}
+.submit:hover{background:#17683e}
+footer{padding:35px 7%;background:#302723;color:white}
+footer p{color:#d7c7c0}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#218653;color:white;padding:15px 22px;border-radius:30px;text-decoration:none;z-index:20}
+.reveal{opacity:0;transform:translateY(25px);transition:.7s}
+.reveal.show{opacity:1;transform:translateY(0)}
+@media(max-width:750px){
+nav{display:none}
+.hero{grid-template-columns:1fr;padding-top:45px}
+.hero img{height:340px}
+.cards,.reviews{grid-template-columns:1fr}
+.photos{grid-template-columns:repeat(2,1fr)}
+.photos img{height:220px}
+.formbox{padding:24px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Jo Beauty.</div>
+<nav>
+<a href="#servicos">Serviços</a>
+<a href="#galeria">Galeria</a>
+<a href="#avaliacoes">Avaliações</a>
+<a href="#agendar">Agendar</a>
+</nav>
+<a href="#agendar" class="btn">Agendar ↗</a>
+</header>
+
+<section class="hero">
+<div class="reveal">
+<div class="tag">Manicure · Pedicure · Nail care</div>
+<h1>Beleza que mora nos <span>detalhes.</span></h1>
+<p>Um momento só seu, com cuidado, capricho e unhas feitas para você se sentir ainda mais confiante.</p>
+<a href="#servicos" class="btn">Conheça os serviços ↗</a>
+</div>
+<img class="reveal" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=85" alt="Manicure profissional">
+</section>
+
+<section id="servicos">
+<div class="heading reveal">
+<div class="tag">Escolha seu cuidado</div>
+<h2>Um toque de beleza,<br>do seu jeito.</h2>
+<p>Escolha o serviço e faça seu pedido de agendamento.</p>
+</div>
+
+<div class="cards">
+<div class="card reveal">
+<div class="tag">01</div>
+<h3>Manicure</h3>
+<p>Cuidados com as unhas e esmaltação caprichada.</p>
+<div class="price">R$ 30</div>
+<button onclick="escolher('Manicure')">Agendar manicure ↗</button>
+</div>
+
+<div class="card reveal">
+<div class="tag">02</div>
+<h3>Pedicure</h3>
+<p>Um cuidado especial para os pés, com conforto e acabamento bonito.</p>
+<div class="price">R$ 35</div>
+<button onclick="escolher('Pedicure')">Agendar pedicure ↗</button>
+</div>
+
+<div class="card reveal">
+<div class="tag">03</div>
+<h3>Manicure + Pedicure</h3>
+<p>Seu momento completo de autocuidado.</p>
+<div class="price">R$ 60</div>
+<button onclick="escolher('Manicure + Pedicure')">Agendar combo ↗</button>
+</div>
+</div>
+<p style="text-align:center;font-size:12px">Valores ilustrativos. Confirmar com a profissional.</p>
+</section>
+
+<section class="gallery" id="galeria">
+<div class="heading reveal">
+<div class="tag">Inspirações reais</div>
+<h2>Um pouquinho do meu trabalho</h2>
+<p>Acabamentos delicados e detalhes que fazem toda a diferença.</p>
+</div>
+<div class="photos">
+<img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=700&q=85" alt="Unhas elegantes">
+<img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=85" alt="Unhas decoradas">
+<img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=700&q=85" alt="Manicure">
+</div>
+</section>
+
+<section id="avaliacoes">
+<div class="heading reveal">
+<div class="tag">Clientes satisfeitas</div>
+<h2>Palavras que aquecem o coração</h2>
+</div>
+<div class="reviews">
+<div class="review"><div class="stars">★★★★★</div><p>“Eu amo o trabalho que ela faz, é simplesmente perfeito. O atendimento é muito bom.”</p><b>Fabiana Barreto</b></div>
+<div class="review"><div class="stars">★★★★★</div><p>“Ótima profissional, amo o trabalho dela!”</p><b>Ana Thalita</b></div>
+<div class="review"><div class="stars">★★★★★</div><p>“Ótimo atendimento, eu amo 🥰”</p><b>Kelly Crisanto</b></div>
+</div>
+</section>
+
+<section class="booking" id="agendar">
+<div class="formbox reveal">
+<div class="tag">Reserve seu momento</div>
+<h2>Vamos marcar suas unhas?</h2>
+<p>Preencha seus dados. Ao finalizar, você será direcionada ao WhatsApp com a mensagem pronta.</p>
+
+<form id="form">
+<div>
+<label>Seu nome</label>
+<input id="nome" type="text" placeholder="Digite seu nome" required>
+</div>
+
+<div>
+<label>Serviço desejado</label>
+<select id="servico" required>
+<option value="">Selecione o serviço</option>
+<option>Manicure</option>
+<option>Pedicure</option>
+<option>Manicure + Pedicure</option>
+</select>
+</div>
+
+<div>
+<label>Dia da semana</label>
+<select id="dia" required>
+<option value="">Escolha o dia</option>
+<option>Segunda-feira</option>
+<option>Terça-feira</option>
+<option>Quarta-feira</option>
+<option>Quinta-feira</option>
+<option>Sexta-feira</option>
+<option>Sábado</option>
+<option>Domingo</option>
+</select>
+</div>
+
+<div>
+<label>Data desejada</label>
+<input id="data" type="date" required>
+</div>
+
+<div>
+<label>Horário desejado</label>
+<select id="hora" required>
+<option value="">Selecione o horário</option>
+<option>09:00</option>
+<option>10:00</option>
+<option>11:00</option>
+<option>12:00</option>
+<option>13:00</option>
+<option>14:00</option>
+<option>15:00</option>
+<option>16:00</option>
+<option>17:00</option>
+<option>18:00</option>
+</select>
+</div>
+
+<button class="submit" type="submit">Finalizar e ir para o WhatsApp ↗</button>
+</form>
+<p style="font-size:12px;text-align:center">O horário será confirmado pela profissional no WhatsApp.</p>
+</div>
+</section>
+
+<footer>
+<div class="logo" style="color:#e4b9af">Jo Beauty.</div>
+<p>Manicure, pedicure e cuidado em cada detalhe.</p>
+<p>Estrada do Poney Club, 1273 · Alvarenga<br>São Bernardo do Campo – SP</p>
+<p>WhatsApp: (11) 99182-5803</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5511991825803" target="_blank">WhatsApp ↗</a>
+
+<script>
+const telefone="5511991825803";
+
+function escolher(servico){
+document.getElementById("servico").value=servico;
+document.getElementById("agendar").scrollIntoView({behavior:"smooth"});
+}
+
+document.getElementById("data").min=new Date().toISOString().split("T")[0];
+
+document.getElementById("form").addEventListener("submit",function(e){
+e.preventDefault();
+
+const nome=document.getElementById("nome").value.trim();
+const servico=document.getElementById("servico").value;
+const dia=document.getElementById("dia").value;
+const data=document.getElementById("data").value.split("-").reverse().join("/");
+const hora=document.getElementById("hora").value;
+
+const mensagem=`Olá, Jo! Meu nome é ${nome} e gostaria de solicitar um agendamento.
+
+Serviço: ${servico}
+Dia da semana: ${dia}
+Data: ${data}
+Horário: ${hora}
+
+Pode confirmar a disponibilidade e o valor?`;
+
+window.open("https://wa.me/"+telefone+"?text="+encodeURIComponent(mensagem),"_blank");
+});
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+observer.unobserve(entry.target);
+}
+});
+},{threshold:.12});
+
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
